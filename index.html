@@ -1,0 +1,1173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>春色漾荡_春日治愈影像_原创生活方式视频品牌</title>
+<meta name="description" content="春色漾荡官方网站，专注春日治愈影像与生活方式原创内容的视频品牌，汇聚优质创作者，打造高品质内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a7c59'/%3E%3Cpath d='M32 12c6 8 10 14 10 20a10 10 0 0 1-20 0c0-6 4-12 10-20z' fill='%23f7f3e8'/%3E%3Cpath d='M32 30v22' stroke='%23c9a227' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --green:#4a7c59;
+    --green-d:#33573f;
+    --green-l:#e8f0e9;
+    --earth:#a9805a;
+    --earth-l:#f3ede3;
+    --cream:#fbf9f3;
+    --ink:#22301f;
+    --ink-2:#4d5b4a;
+    --line:#dde5da;
+    --gold:#c9a227;
+    --radius:16px;
+    --head-h:112px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  ul{list-style:none;}
+  h1,h2,h3,h4{line-height:1.35;font-weight:700;letter-spacing:.5px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  section{scroll-margin-top:var(--head-h);}
+
+  /* ============ 吸顶公告 + 页头 ============ */
+  .top-fix{position:sticky;top:0;z-index:900;}
+  .notice{
+    background:linear-gradient(90deg,var(--green-d),var(--green) 55%,#6d9a78);
+    color:#f2f7f1;font-size:13.5px;letter-spacing:.3px;
+  }
+  .notice .wrap{display:flex;align-items:center;gap:12px;min-height:36px;padding:5px 0;flex-wrap:wrap;}
+  .notice .tag{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap;}
+  .notice p{flex:1;min-width:200px;line-height:1.5;}
+  .notice a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap;}
+  .header{
+    background:rgba(251,249,243,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header .wrap{display:flex;align-items:center;gap:22px;min-height:74px;padding:8px 0;}
+  .brand{display:flex;align-items:center;gap:11px;flex-shrink:0;}
+  .brand .logo{width:40px;height:40px;flex-shrink:0;}
+  .brand .bt{display:flex;flex-direction:column;line-height:1.2;}
+  .brand .bt b{font-size:19px;letter-spacing:2px;}
+  .brand .bt span{font-size:11px;color:var(--ink-2);letter-spacing:1.6px;text-transform:uppercase;}
+  .nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;}
+  .nav a{font-size:14.5px;padding:8px 12px;border-radius:9px;color:var(--ink-2);transition:.2s;white-space:nowrap;}
+  .nav a:hover{background:var(--green-l);color:var(--green-d);}
+  .h-tools{display:flex;align-items:center;gap:10px;}
+  .search{position:relative;display:flex;align-items:center;}
+  .search input{
+    width:186px;border:1px solid var(--line);background:#fff;
+    border-radius:999px;padding:9px 38px 9px 16px;font-size:13.5px;color:var(--ink);
+    outline:none;transition:.25s;
+  }
+  .search input:focus{border-color:var(--green);width:220px;box-shadow:0 0 0 3px rgba(74,124,89,.13);}
+  .search .sbtn{position:absolute;right:5px;width:29px;height:29px;border-radius:50%;background:var(--green);display:grid;place-items:center;color:#fff;}
+  .search .sbtn svg{width:14px;height:14px;}
+  .search-fb{
+    position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:10px;font-size:13px;box-shadow:0 14px 34px -14px rgba(34,48,31,.35);
+    display:none;z-index:50;color:var(--ink-2);
+  }
+  .search-fb.on{display:block;}
+  .search-fb b{color:var(--green-d);}
+  .btn{
+    display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:9px 20px;
+    font-size:14px;font-weight:600;transition:.22s;border:1px solid transparent;
+  }
+  .btn-main{background:var(--green);color:#fff;box-shadow:0 8px 18px -10px rgba(74,124,89,.9);}
+  .btn-main:hover{background:var(--green-d);transform:translateY(-1px);}
+  .btn-ghost{border-color:var(--line);color:var(--ink-2);background:#fff;}
+  .btn-ghost:hover{border-color:var(--green);color:var(--green-d);}
+  .btn-gold{background:var(--gold);color:#2c2508;}
+  .btn-gold:hover{filter:brightness(1.07);transform:translateY(-1px);}
+  .burger{display:none;width:42px;height:42px;border-radius:11px;border:1px solid var(--line);background:#fff;place-items:center;}
+  .burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;border-radius:2px;transition:.25s;}
+  .m-nav{display:none;background:#fff;border-bottom:1px solid var(--line);padding:10px 0 16px;}
+  .m-nav.on{display:block;}
+  .m-nav a{display:block;padding:11px 6px;font-size:15px;border-bottom:1px dashed var(--line);color:var(--ink-2);}
+  .m-nav a:last-child{border-bottom:none;}
+
+  /* ============ 首屏（5:5 大幅图文） ============ */
+  .hero{padding:52px 0 60px;background:
+     radial-gradient(1100px 420px at 82% -12%,#e6efe4 0%,transparent 62%),
+     radial-gradient(760px 380px at 4% 100%,#f4ecdd 0%,transparent 60%);
+  }
+  .hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;align-items:center;}
+  .hero .kicker{display:inline-flex;align-items:center;gap:9px;font-size:13px;color:var(--green-d);font-weight:600;letter-spacing:1.2px;background:var(--green-l);border:1px solid #d3e3d5;border-radius:999px;padding:5px 15px;}
+  .hero .kicker i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block;}
+  .hero h1{
+    font-size:clamp(34px,4.6vw,58px);letter-spacing:3px;margin:20px 0 8px;color:var(--green-d);
+    font-weight:800;line-height:1.22;
+  }
+  .hero h1 em{font-style:normal;background:linear-gradient(transparent 66%,#f0e3b2 0);padding:0 2px;}
+  .hero .sub{font-size:16.5px;color:var(--ink-2);max-width:34em;margin-bottom:16px;font-weight:600;letter-spacing:.4px;}
+  .hero .intro{font-size:15px;color:var(--ink-2);line-height:1.95;text-align:justify;}
+  .hero .intro b{color:var(--green-d);}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 30px;}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-top:1px solid var(--line);padding-top:22px;}
+  .stats div b{display:block;font-size:26px;color:var(--green-d);letter-spacing:.6px;font-weight:800;}
+  .stats div span{font-size:12.5px;color:var(--ink-2);letter-spacing:.4px;}
+  .hero-visual{position:relative;}
+  .hero-visual .frame{border-radius:26px;overflow:hidden;box-shadow:0 34px 70px -38px rgba(51,87,63,.65);border:1px solid #e0e8dc;background:#fff;}
+  .hero-visual .frame img{width:100%;aspect-ratio:5/5.4;object-fit:cover;}
+  .hero-badge{
+    position:absolute;left:-16px;bottom:26px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:12px 16px;box-shadow:0 20px 44px -24px rgba(34,48,31,.5);
+    display:flex;align-items:center;gap:10px;
+  }
+  .hero-badge .dot{width:34px;height:34px;border-radius:50%;background:var(--earth-l);display:grid;place-items:center;color:var(--earth);font-weight:800;font-size:14px;}
+  .hero-badge small{display:block;font-size:11.5px;color:var(--ink-2);letter-spacing:.5px;}
+  .hero-badge b{font-size:14px;color:var(--green-d);}
+
+  /* ============ 通用 section 头 ============ */
+  .sec{padding:64px 0;}
+  .sec.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;margin-bottom:34px;flex-wrap:wrap;}
+  .sec-head .l h2{font-size:clamp(23px,2.6vw,31px);color:var(--green-d);letter-spacing:1.4px;}
+  .sec-head .l h2 span{color:var(--gold);}
+  .sec-head .l p{font-size:14px;color:var(--ink-2);margin-top:7px;max-width:52em;}
+  .sec-head .r{font-size:13.5px;color:var(--ink-2);}
+  .sec-head .r a{border-bottom:1px solid var(--green);color:var(--green-d);padding-bottom:1px;}
+
+  /* ============ 视频区：两列图文卡片 ============ */
+  .v-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;}
+  .v-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:.26s;
+  }
+  .v-card:hover{transform:translateY(-4px);box-shadow:0 26px 48px -30px rgba(51,87,63,.6);border-color:#c6dcc9;}
+  .v-cover{position:relative;overflow:hidden;}
+  .v-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:.5s;}
+  .v-card:hover .v-cover img{transform:scale(1.035);}
+  .v-cover .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(20,32,20,0) 45%,rgba(20,32,20,.42));}
+  .v-cover .play i{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;color:var(--green-d);font-size:17px;box-shadow:0 8px 20px -8px rgba(0,0,0,.6);}
+  .v-cover .dur{position:absolute;right:10px;bottom:10px;background:rgba(20,32,20,.72);color:#fff;font-size:12px;border-radius:6px;padding:1px 8px;}
+  .v-body{padding:17px 19px 19px;display:flex;flex-direction:column;gap:9px;flex:1;}
+  .v-body h3{font-size:17.5px;color:var(--ink);letter-spacing:.4px;}
+  .v-body p{font-size:13.5px;color:var(--ink-2);line-height:1.8;}
+  .tags{display:flex;gap:7px;flex-wrap:wrap;}
+  .tags span{font-size:11.5px;background:var(--green-l);color:var(--green-d);border-radius:999px;padding:2px 10px;}
+  .tags span.e{background:var(--earth-l);color:#8a6239;}
+  .v-meta{display:flex;align-items:center;gap:10px;font-size:12.5px;color:#7c8a79;margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);flex-wrap:wrap;}
+  .v-meta .au{color:var(--green-d);font-weight:600;}
+  .v-acts{display:flex;gap:7px;margin-left:auto;}
+  .v-acts button{
+    display:inline-flex;align-items:center;gap:4px;font-size:12.5px;color:var(--ink-2);
+    border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:#fff;transition:.2s;
+  }
+  .v-acts button:hover{border-color:var(--green);color:var(--green-d);}
+  .v-acts button.on{background:var(--green-l);border-color:#bcd6c0;color:var(--green-d);font-weight:700;}
+  .v-acts button svg{width:13px;height:13px;}
+
+  /* 视频文字列表 */
+  .v-list{margin-top:24px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;}
+  .v-row{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);transition:.2s;}
+  .v-row:last-child{border-bottom:none;}
+  .v-row:hover{background:#f7faf6;}
+  .v-row .mini{width:74px;height:50px;border-radius:9px;overflow:hidden;border:1px solid var(--line);}
+  .v-row .mini img{width:100%;height:100%;object-fit:cover;}
+  .v-row h3{font-size:15.5px;letter-spacing:.3px;}
+  .v-row p{font-size:12.8px;color:var(--ink-2);margin-top:3px;}
+  .v-row .rmeta{font-size:12.5px;color:#7c8a79;white-space:nowrap;text-align:right;}
+  .v-row .rmeta b{display:block;color:var(--green-d);font-size:13.5px;}
+
+  /* ============ 专题/企划 ============ */
+  .sp-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:22px;}
+  .sp{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;display:flex;flex-direction:column;gap:13px;transition:.25s;}
+  .sp:hover{transform:translateY(-3px);box-shadow:0 24px 44px -32px rgba(51,87,63,.6);}
+  .sp.hl{background:linear-gradient(160deg,#33573f,#4a7c59 62%,#5f8f6b);color:#eef4ee;border-color:transparent;}
+  .sp.hl .spimg{border-radius:12px;overflow:hidden;margin-bottom:2px;}
+  .sp.hl .spimg img{width:100%;aspect-ratio:16/8.4;object-fit:cover;}
+  .sp .state{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;letter-spacing:.6px;border-radius:999px;padding:3px 11px;align-self:flex-start;background:var(--green-l);color:var(--green-d);}
+  .sp.hl .state{background:rgba(255,255,255,.16);color:#f4f8f3;border:1px solid rgba(255,255,255,.28);}
+  .sp .state i{width:6px;height:6px;border-radius:50%;background:var(--gold);}
+  .sp h3{font-size:18px;letter-spacing:.5px;}
+  .sp.hl h3{color:#fff;}
+  .sp .desc{font-size:13.4px;color:var(--ink-2);line-height:1.8;}
+  .sp.hl .desc{color:#d8e6d9;}
+  .sp ul{display:flex;flex-direction:column;gap:8px;margin-top:2px;}
+  .sp ul li{font-size:13px;padding-left:15px;position:relative;color:var(--ink-2);line-height:1.7;}
+  .sp.hl ul li{color:#dce9dd;}
+  .sp ul li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--earth);}
+  .sp.hl ul li::before{background:var(--gold);}
+
+  /* ============ 关键词解析（长文） ============ */
+  .read{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3.6vw,46px);}
+  .read .lead{font-size:15.5px;color:var(--ink-2);line-height:2;text-align:justify;border-left:3px solid var(--gold);padding-left:18px;margin-bottom:26px;}
+  .read h3{font-size:19px;color:var(--green-d);margin:26px 0 11px;letter-spacing:.8px;display:flex;align-items:center;gap:10px;}
+  .read h3::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green);display:inline-block;flex-shrink:0;}
+  .read p{font-size:14.8px;color:var(--ink-2);line-height:2.05;text-align:justify;margin-bottom:11px;}
+  .read p b{color:var(--green-d);}
+  .read .quote{
+    background:var(--earth-l);border-radius:14px;padding:16px 20px;font-size:14px;color:#6f5639;
+    line-height:1.9;margin:18px 0;border-left:3px solid var(--earth);
+  }
+
+  /* ============ 作者区：单行名录 ============ */
+  .au-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
+  .au{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;text-align:center;transition:.25s;display:flex;flex-direction:column;align-items:center;gap:9px;}
+  .au:hover{transform:translateY(-3px);border-color:#c6dcc9;box-shadow:0 20px 38px -30px rgba(51,87,63,.7);}
+  .au .av{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:800;color:#fff;letter-spacing:1px;}
+  .au h3{font-size:16px;}
+  .au .field{font-size:12px;color:var(--green-d);background:var(--green-l);border-radius:999px;padding:2px 11px;}
+  .au .nums{display:flex;gap:14px;font-size:12px;color:#7c8a79;}
+  .au .nums b{color:var(--green-d);}
+  .au .bio{font-size:12.8px;color:var(--ink-2);line-height:1.75;text-align:left;}
+  .au .more{font-size:12.5px;color:var(--green-d);border:1px solid var(--line);border-radius:999px;padding:4px 14px;margin-top:2px;}
+  .au .more:hover{border-color:var(--green);background:var(--green-l);}
+
+  /* ============ 评价区：双列短评 ============ */
+  .cm-grid{columns:2;column-gap:20px;}
+  .cm{break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:20px;transition:.22s;}
+  .cm:hover{border-color:#c6dcc9;box-shadow:0 18px 34px -30px rgba(51,87,63,.8);}
+  .cm .ct{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .cm .ct .cav{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff;flex-shrink:0;}
+  .cm .ct b{font-size:14px;}
+  .cm .ct small{display:block;font-size:11.5px;color:#8b9888;}
+  .cm .stars{margin-left:auto;color:var(--gold);font-size:12.5px;letter-spacing:1px;white-space:nowrap;}
+  .cm p{font-size:13.5px;color:var(--ink-2);line-height:1.85;}
+  .cm .ref{margin-top:9px;font-size:11.5px;color:#8b9888;border-top:1px dashed var(--line);padding-top:8px;}
+
+  /* ============ 企业动态 / 时间线 ============ */
+  .log{border-left:2px solid var(--line);padding-left:26px;display:flex;flex-direction:column;gap:24px;}
+  .log li{position:relative;}
+  .log li::before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--green);}
+  .log .lt{font-size:12px;color:var(--earth);font-weight:700;letter-spacing:1px;}
+  .log h3{font-size:16px;margin:3px 0 4px;}
+  .log p{font-size:13.4px;color:var(--ink-2);line-height:1.8;}
+
+  /* ============ 合作墙 ============ */
+  .pt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
+  .pt{border:1px solid var(--line);border-radius:13px;background:#fff;min-height:96px;display:grid;place-items:center;gap:6px;padding:14px;text-align:center;transition:.22s;}
+  .pt:hover{border-color:var(--green);background:#f8fbf7;}
+  .pt .pl{font-size:15px;font-weight:800;color:var(--green-d);letter-spacing:1.4px;}
+  .pt small{font-size:11.5px;color:#8b9888;letter-spacing:.4px;}
+
+  /* ============ FAQ ============ */
+  .faq{display:flex;flex-direction:column;gap:12px;}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:13px;padding:0 20px;transition:.2s;}
+  .faq details[open]{border-color:#bcd6c0;box-shadow:0 16px 32px -30px rgba(51,87,63,.9);}
+  .faq summary{list-style:none;cursor:pointer;padding:16px 30px 16px 0;font-size:15px;font-weight:600;position:relative;letter-spacing:.3px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:19px;color:var(--green);font-weight:400;transition:.25s;}
+  .faq details[open] summary::after{content:"−";}
+  .faq details p{font-size:13.6px;color:var(--ink-2);line-height:1.9;padding-bottom:16px;border-top:1px dashed var(--line);padding-top:12px;}
+
+  /* ============ 投稿/联系 CTA ============ */
+  .cta{background:linear-gradient(120deg,#33573f,#4a7c59 58%,#67966f);border-radius:24px;padding:clamp(26px,4vw,52px);color:#eef5ee;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:34px;align-items:center;}
+  .cta h2{font-size:clamp(22px,2.6vw,30px);color:#fff;letter-spacing:1.2px;margin-bottom:10px;}
+  .cta p{font-size:14.5px;color:#d9e7da;line-height:1.95;max-width:44em;}
+  .cta .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;}
+  .cta .info{display:flex;flex-direction:column;gap:12px;font-size:13.5px;color:#d9e7da;border-left:1px solid rgba(255,255,255,.24);padding-left:26px;}
+  .cta .info b{color:#fff;display:block;font-size:14px;}
+
+  /* ============ 页脚 ============ */
+  footer{background:#22301f;color:#b9c6b5;padding:54px 0 26px;margin-top:0;}
+  .f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:32px;}
+  footer h4{font-size:14px;color:#eef4ee;letter-spacing:1.4px;margin-bottom:13px;}
+  footer p{font-size:13px;line-height:1.95;color:#9cae98;}
+  footer ul{display:flex;flex-direction:column;gap:8px;}
+  footer ul a{font-size:13px;color:#9cae98;transition:.2s;}
+  footer ul a:hover{color:#fff;}
+  footer .fbrand{display:flex;align-items:center;gap:11px;margin-bottom:13px;}
+  footer .fbrand b{font-size:18px;color:#fff;letter-spacing:2.4px;}
+  .f-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#86977f;}
+
+  /* ============ 回到顶部 & Toast ============ */
+  .to-top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -12px rgba(51,87,63,.9);opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;z-index:800;}
+  .to-top.on{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .to-top:hover{background:var(--green-d);}
+  .toast{position:fixed;left:50%;bottom:36px;transform:translate(-50%,18px);background:#22301f;color:#f2f7f1;padding:11px 22px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.3s;z-index:1000;box-shadow:0 18px 40px -16px rgba(0,0,0,.6);}
+  .toast.on{opacity:1;transform:translate(-50%,0);}
+
+  /* ============ 弹窗 ============ */
+  .modal{position:fixed;inset:0;background:rgba(20,32,20,.55);display:none;place-items:center;z-index:1100;padding:20px;}
+  .modal.on{display:grid;}
+  .modal .box{background:#fff;border-radius:18px;padding:28px;width:min(460px,94vw);position:relative;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);}
+  .modal .box h3{font-size:18px;color:var(--green-d);margin-bottom:8px;letter-spacing:.6px;}
+  .modal .box p{font-size:13.6px;color:var(--ink-2);line-height:1.9;margin-bottom:14px;}
+  .modal .box textarea,.modal .box input{width:100%;border:1px solid var(--line);border-radius:11px;padding:11px 14px;font-size:13.6px;font-family:inherit;outline:none;resize:vertical;color:var(--ink);}
+  .modal .box textarea:focus,.modal .box input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(74,124,89,.13);}
+  .modal .box .row{display:flex;gap:10px;margin-top:16px;justify-content:flex-end;}
+  .modal .x{position:absolute;right:14px;top:10px;font-size:22px;color:#8b9888;line-height:1;}
+
+  /* ============ 响应式 ============ */
+  @media(max-width:1000px){
+    .hero .grid{gap:34px;}
+    .sp-grid{grid-template-columns:1fr 1fr;}
+    .au-list{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .f-grid{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+    .cta .info{border-left:none;border-top:1px solid rgba(255,255,255,.24);padding-left:0;padding-top:20px;flex-direction:row;flex-wrap:wrap;gap:24px;}
+  }
+  @media(max-width:880px){
+    .nav{display:none;}
+    .burger{display:grid;}
+    .search input{width:140px;}
+    .search input:focus{width:170px;}
+    .hero .grid{grid-template-columns:1fr;}
+    .hero-visual .frame img{aspect-ratio:16/11;}
+    .hero-badge{left:10px;bottom:-14px;}
+    .v-grid{grid-template-columns:1fr;}
+    .cm-grid{columns:1;}
+    .sp-grid{grid-template-columns:1fr;}
+    .pt-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+  @media(max-width:620px){
+    :root{--head-h:126px;}
+    .header .wrap{min-height:66px;gap:12px;}
+    .brand .bt b{font-size:17px;letter-spacing:1.4px;}
+    .brand .bt span{font-size:10px;letter-spacing:1px;}
+    .search{display:none;}
+    .h-tools .btn-main{padding:8px 15px;font-size:13px;}
+    .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+    .stats div b{font-size:21px;}
+    .stats div span{font-size:11px;}
+    .au-list{grid-template-columns:1fr;}
+    .v-row{grid-template-columns:56px minmax(0,1fr);gap:12px;}
+    .v-row .mini{width:56px;height:42px;}
+    .v-row .rmeta{grid-column:1/-1;text-align:left;display:flex;gap:14px;}
+    .v-row .rmeta b{display:inline;}
+    .f-grid{grid-template-columns:1fr;}
+    .hero{padding:34px 0 46px;}
+    .sec{padding:44px 0;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ======= 吸顶区：公告条 + 页头 ======= -->
+<div class="top-fix">
+  <div class="notice" role="region" aria-label="平台公告">
+    <div class="wrap">
+      <span class="tag">春季企划</span>
+      <p>《春日漾荡·24帧》共创征集今日上线：开放 12 个城市取景地投稿通道，入选作品将进入官网首页春季专区并获得高清修复支持。</p>
+      <a href="#join">查看参与方式</a>
+    </div>
+  </div>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="春色漾荡官网首页">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="15" fill="#4a7c59"/>
+          <path d="M32 12c6 8 10 14 10 20a10 10 0 0 1-20 0c0-6 4-12 10-20z" fill="#f7f3e8"/>
+          <path d="M32 30v22" stroke="#c9a227" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="32" cy="52" r="3.4" fill="#c9a227"/>
+        </svg>
+        <span class="bt">
+          <b>春色漾荡</b>
+          <span>SPRING RIPPLE STUDIO</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#videos">精选视频</a>
+        <a href="#plans">专题企划</a>
+        <a href="#read">品牌解读</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">社区口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="h-tools">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜春日光影 / 城市 / 创作者" aria-label="站内搜索">
+          <button class="sbtn" id="searchBtn" aria-label="搜索">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+          <div class="search-fb" id="searchFb"></div>
+        </div>
+        <button class="btn btn-main" data-modal="joinModal">投稿</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="m-nav" id="mNav">
+    <div class="wrap">
+      <a href="#videos">精选视频</a>
+      <a href="#plans">专题企划</a>
+      <a href="#read">品牌解读</a>
+      <a href="#authors">创作者</a>
+      <a href="#reviews">社区口碑</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">帮助中心</a>
+      <a href="#join">投稿与联系</a>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ======= S2 品牌首屏 ======= -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div class="grid">
+        <div class="l">
+          <span class="kicker"><i></i>春日治愈影像 · 官方网站</span>
+          <h1>春色漾荡</h1>
+          <p class="sub">让每一帧春天，都有被认真记录的资格。</p>
+          <p class="intro">
+            春色漾荡是一家专注于<strong>春日治愈影像与在地生活方式</strong>的视频品牌企业，深耕自然影像与城市观察的垂直领域。作为国内较早提出“季节影像档案”概念的内容平台，我们以<strong>原创、正版、高清</strong>为核心标准，搭建从选题孵化、拍摄支持到发行分发的完整内容生态。自二〇一九年持续运营至今，累计出品长片与短章影像一千二百余部，陪伴超过三百二十万名观众在屏幕前看见春天。我们相信，真实比滤镜更有力量，专业让温暖被更多人看见。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-main" href="#videos">观看精选影像</a>
+            <a class="btn btn-ghost" href="#plans">浏览春季企划</a>
+            <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          </div>
+          <div class="stats">
+            <div><b>1,268</b><span>原创影像作品</span></div>
+            <div><b>326万</b><span>社区观众规模</span></div>
+            <div><b>47</b><span>签约创作者</span></div>
+          </div>
+        </div>
+        <div class="r hero-visual">
+          <div class="frame">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 760'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23e7f1e4'/%3E%3Cstop offset='55%25' stop-color='%23f6efdf'/%3E%3Cstop offset='100%25' stop-color='%23dfeadd'/%3E%3C/linearGradient%3E%3ClinearGradient id='hill1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236d9a78'/%3E%3Cstop offset='1' stop-color='%234a7c59'/%3E%3C/linearGradient%3E%3ClinearGradient id='hill2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2333573f'/%3E%3Cstop offset='1' stop-color='%232a4633'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='700' height='760' fill='url(%23sky)'/%3E%3Ccircle cx='520' cy='168' r='78' fill='%23f3e2a8' opacity='0.85'/%3E%3Ccircle cx='520' cy='168' r='112' fill='%23f3e2a8' opacity='0.28'/%3E%3Cpath d='M0 470 Q170 372 340 452 T700 426 V760 H0 Z' fill='url(%23hill1)'/%3E%3Cpath d='M0 566 Q200 486 400 552 T700 528 V760 H0 Z' fill='url(%23hill2)'/%3E%3Cg stroke='%23f2f7ee' stroke-width='3' stroke-linecap='round' opacity='0.75'%3E%3Cpath d='M120 620 q26 -46 52 0'/%3E%3Cpath d='M196 640 q22 -38 44 0'/%3E%3Cpath d='M470 630 q24 -42 48 0'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.9'%3E%3Ccircle cx='176' cy='300' r='4'/%3E%3Ccircle cx='238' cy='256' r='3'/%3E%3Ccircle cx='318' cy='322' r='5'/%3E%3Ccircle cx='392' cy='270' r='3.4'/%3E%3Ccircle cx='446' cy='336' r='4.4'/%3E%3C/g%3E%3Cg stroke='%2333573f' stroke-width='4' fill='none' stroke-linecap='round'%3E%3Cpath d='M96 700 q4 -70 26 -104'/%3E%3Cpath d='M600 706 q-6 -64 -30 -96'/%3E%3C/g%3E%3Cg fill='%23c9a227'%3E%3Ccircle cx='120' cy='592' r='7'/%3E%3Ccircle cx='574' cy='606' r='6'/%3E%3C/g%3E%3Ctext x='44' y='96' font-family='sans-serif' font-size='19' fill='%2333573f' letter-spacing='7' opacity='0.72'%3ESPRING RIPPLE%3C/text%3E%3C/svg%3E" alt="春色漾荡品牌主视觉：暖阳下的青绿山谷与飘散花瓣构成的春日场景" width="700" height="760">
+          </div>
+          <div class="hero-badge">
+            <span class="dot">24</span>
+            <span>
+              <small>春季企划进行中</small>
+              <b>24帧 · 城市春日档案</b>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= S3 精选视频（两列图文卡片 + 文字列表） ======= -->
+  <section class="sec alt" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="l">
+          <h2>精选影像 <span>·</span> 本周焦点</h2>
+          <p>由编辑部与社区评审共同选出的春日代表作，全部为春色漾荡官方发布或创作者原创正版内容，支持高清播放与收藏。</p>
+        </div>
+        <div class="r"><a href="#plans">查看全部春季片单 →</a></div>
+      </div>
+
+      <div class="v-grid">
+        <article class="v-card">
+          <div class="v-cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f4ecd6'/%3E%3Cstop offset='1' stop-color='%23d9e8d6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23a)'/%3E%3Cpath d='M0 340 Q200 292 400 332 T800 312 V450 H0 Z' fill='%234a7c59'/%3E%3Cpath d='M0 386 Q240 344 480 380 T800 360 V450 H0 Z' fill='%2333573f'/%3E%3Cg stroke='%2333573f' stroke-width='5' fill='none' stroke-linecap='round'%3E%3Cpath d='M110 396 q2 -58 20 -86'/%3E%3Cpath d='M660 400 q-4 -54 -24 -82'/%3E%3C/g%3E%3Cg fill='%23e8c9c1'%3E%3Ccircle cx='200' cy='150' r='10'/%3E%3Ccircle cx='250' cy='116' r='7'/%3E%3Ccircle cx='300' cy='166' r='9'/%3E%3Ccircle cx='560' cy='132' r='8'/%3E%3Ccircle cx='612' cy='170' r='11'/%3E%3Ccircle cx='500' cy='96' r='6'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.85'%3E%3Ccircle cx='420' cy='130' r='4'/%3E%3Ccircle cx='366' cy='92' r='3'/%3E%3C/g%3E%3Ctext x='40' y='64' font-family='sans-serif' font-size='17' fill='%2333573f' letter-spacing='5' opacity='0.68'%3E01 / 城市春日档案%3C/text%3E%3C/svg%3E" alt="城市春日档案视频封面：远山与散落樱瓣的晨光画面" width="800" height="450">
+            <div class="play"><i>▶</i></div>
+            <span class="dur">08:42</span>
+          </div>
+          <div class="v-body">
+            <div class="tags"><span>城市探索</span><span class="e">春日企划</span><span>高清</span></div>
+            <h3>城市春日档案 · 早七点的河堤公园</h3>
+            <p>用一台手持相机记录城市醒来的一小时：雾、水鸟、慢跑的人与卖早点的小摊，记录一座城市最不设防的春天。</p>
+            <div class="v-meta">
+              <span class="au">@山野小满</span>
+              <span>播放 12.8万</span>
+              <div class="v-acts">
+                <button class="like" data-base="3241"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4-7a2 2 0 0 1 2 2v4h5.2a2 2 0 0 1 2 2.3l-1.1 6A2 2 0 0 1 17.1 20H7"/></svg><span>3241</span></button>
+                <button class="fav" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7a4.1 4.1 0 0 1 7 3.6C19 15.4 12 20 12 20z"/></svg><span>收藏</span></button>
+                <button class="share">分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="v-card">
+          <div class="v-cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23f3ede3'/%3E%3Cg%3E%3Crect x='60' y='250' width='680' height='150' fill='%238a6a4a'/%3E%3Crect x='60' y='250' width='680' height='12' fill='%23a9805a'/%3E%3C/g%3E%3Cg%3E%3Crect x='150' y='150' width='180' height='120' rx='8' fill='%23ffffff'/%3E%3Crect x='170' y='172' width='140' height='10' rx='5' fill='%23c9b79b'/%3E%3Crect x='170' y='196' width='100' height='8' rx='4' fill='%23d8cbb4'/%3E%3Crect x='170' y='216' width='120' height='8' rx='4' fill='%23d8cbb4'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='470' cy='198' r='46' fill='%23e8c9c1'/%3E%3Ccircle cx='470' cy='198' r='30' fill='%23f6e2dc'/%3E%3C/g%3E%3Cg stroke='%234a7c59' stroke-width='6' stroke-linecap='round' fill='none'%3E%3Cpath d='M600 250 q-6 -68 -34 -100'/%3E%3C/g%3E%3Cg fill='%234a7c59'%3E%3Cellipse cx='566' cy='150' rx='22' ry='12' transform='rotate(-28 566 150)'/%3E%3Cellipse cx='616' cy='132' rx='20' ry='11' transform='rotate(22 616 132)'/%3E%3C/g%3E%3Ctext x='40' y='64' font-family='sans-serif' font-size='17' fill='%236f5639' letter-spacing='5' opacity='0.7'%3E02 / 厨房里的春天%3C/text%3E%3C/svg%3E" alt="厨房里的春天视频封面：木质餐桌上摆着白色器皿与粉色小花" width="800" height="450">
+            <div class="play"><i>▶</i></div>
+            <span class="dur">12:05</span>
+          </div>
+          <div class="v-body">
+            <div class="tags"><span>美食烹饪</span><span>生活方式</span><span class="e">原创</span></div>
+            <h3>厨房里的春天 · 三道春日时蔬小菜</h3>
+            <p>香椿、春笋、豌豆尖，从菜场挑选到下锅翻炒的完整过程，附一份可以照着做的春日小菜清单。</p>
+            <div class="v-meta">
+              <span class="au">@阿栗的灶台</span>
+              <span>播放 9.6万</span>
+              <div class="v-acts">
+                <button class="like" data-base="2738"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3zm0 0 4-7a2 2 0 0 1 2 2v4h5.2a2 2 0 0 1 2 2.3l-1.1 6A2 2 0 0 1 17.1 20H7"/></svg><span>2738</span></button>
+                <button class="fav" aria-label="收藏"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.6-7-9.4A4.1 4.1 0 0 1 12 7a4.1 4.1 0 0 1 7 3.6C19 15.4 12 20 12 20z"/></svg><span>收藏</span></button>
+                <button class="share">分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="v-list">
+        <div class="v-row">
+          <div class="mini"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Crect width='160' height='100' fill='%23dbe8da'/%3E%3Cpath d='M0 74 Q40 54 80 70 T160 60 V100 H0 Z' fill='%234a7c59'/%3E%3Ccircle cx='122' cy='28' r='14' fill='%23f3e2a8'/%3E%3C/svg%3E" alt="晨跑者的春天视频缩略图：绿色坡地与晨间太阳" width="160" height="100"></div>
+          <div>
+            <h3>晨跑者的春天 · 五点半的城市呼吸</h3>
+            <p>记录公园跑道上第一批人，以及他们为什么坚持在天亮前出门。</p>
+          </div>
+          <div class="rmeta"><b>健康运动</b>播放 7.2万</div>
+        </div>
+        <div class="v-row">
+          <div class="mini"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Crect width='160' height='100' fill='%23f0e6d6'/%3E%3Crect x='22' y='30' width='50' height='54' rx='4' fill='%23a9805a'/%3E%3Crect x='88' y='18' width='48' height='66' rx='4' fill='%236d9a78'/%3E%3C/svg%3E" alt="老屋翻新的春天视频缩略图：两栋不同颜色的房舍剪影" width="160" height="100"></div>
+          <div>
+            <h3>老屋翻新的春天 · 一间三十平米工作室</h3>
+            <p>从刷墙到布光，一个人用八周时间把旧仓库变成拍摄间。</p>
+          </div>
+          <div class="rmeta"><b>家居收纳</b>播放 5.8万</div>
+        </div>
+        <div class="v-row">
+          <div class="mini"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Crect width='160' height='100' fill='%23e3e9ef'/%3E%3Cg stroke='%234a7c59' stroke-width='3' fill='none'%3E%3Cpath d='M30 86 q6 -38 26 -52'/%3E%3Cpath d='M96 88 q-4 -34 -22 -48'/%3E%3C/g%3E%3Ccircle cx='120' cy='30' r='9' fill='%23e8c9c1'/%3E%3C/svg%3E" alt="花市清晨视频缩略图：枝条与粉色小花组成的简笔构图" width="160" height="100"></div>
+          <div>
+            <h3>花市清晨 · 跟着摊主逛一次批发市场</h3>
+            <p>凌晨四点的鲜花批发市场，价格、品类与挑选技巧一次讲清。</p>
+          </div>
+          <div class="rmeta"><b>实用技巧</b>播放 6.4万</div>
+        </div>
+        <div class="v-row">
+          <div class="mini"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 100'%3E%3Crect width='160' height='100' fill='%23e9e4f0'/%3E%3Crect x='24' y='24' width='112' height='58' rx='6' fill='%239c8fb0'/%3E%3Crect x='34' y='34' width='92' height='38' rx='3' fill='%23dcd5e8'/%3E%3C/svg%3E" alt="纪录片幕后视频缩略图：紫色监视器与取景框" width="160" height="100"></div>
+          <div>
+            <h3>镜头背后的春天 · 一次纪录片现场记录</h3>
+            <p>拍摄现场收音、布光与调度，看看一部十分钟短片的真实成本。</p>
+          </div>
+          <div class="rmeta"><b>创作幕后</b>播放 4.9万</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= S4 专题企划 ======= -->
+  <section class="sec" id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="l">
+          <h2>专题企划 <span>·</span> 春天正在发生</h2>
+          <p>春色漾荡每年以专题方式沉淀季节内容，从城市到乡野，从餐桌到旅途，形成可持续检索的春日影像档案。</p>
+        </div>
+        <div class="r">共 4 个进行中的企划</div>
+      </div>
+
+      <div class="sp-grid">
+        <article class="sp hl">
+          <div class="spimg">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 420'%3E%3Crect width='800' height='420' fill='%232a4633'/%3E%3Cg fill='none' stroke='%23679 66f' stroke-width='2' opacity='0.5'%3E%3Ccircle cx='400' cy='230' r='120'/%3E%3Ccircle cx='400' cy='230' r='170'/%3E%3C/g%3E%3Cg fill='%236d9a78'%3E%3Ccircle cx='180' cy='120' r='5'/%3E%3Ccircle cx='620' cy='96' r='4'/%3E%3Ccircle cx='520' cy='320' r='6'/%3E%3Ccircle cx='260' cy='330' r='4'/%3E%3C/g%3E%3Cpath d='M0 372 Q200 320 400 356 T800 340 V420 H0 Z' fill='%234a7c59'/%3E%3Ctext x='40' y='64' font-family='sans-serif' font-size='18' fill='%23dfeade' letter-spacing='6'%3E24 FRAMES OF SPRING%3C/text%3E%3C/svg%3E" alt="24帧城市春日档案专题主图：深绿色调的山线与同心圆构图" width="800" height="420">
+          </div>
+          <span class="state"><i></i>更新中 · 已上线 9 期</span>
+          <h3>24帧 · 城市春日档案</h3>
+          <p class="desc">以二十四帧为一组，记录一座城市在春天里的细微变化，每期由不同创作者接管镜头。春季共创征集通道现已开放报名。</p>
+          <ul>
+            <li>第 9 期：江南老巷的晾衣绳与雨</li>
+            <li>第 8 期：地铁口的玉兰花期记录</li>
+            <li>第 7 期：菜市场里的第一篮春笋</li>
+          </ul>
+        </article>
+
+        <article class="sp">
+          <span class="state"><i></i>已完结 · 12 集</span>
+          <h3>一碗春食</h3>
+          <p class="desc">走进十二个家庭的厨房，记录春天被端上餐桌的样子。全部为原创正版内容，可在官网高清观看。</p>
+          <ul>
+            <li>第一集：外婆的青团手法</li>
+            <li>第二集：凌晨的豆腐作坊</li>
+            <li>第三集：一个人的春日便当</li>
+          </ul>
+        </article>
+
+        <article class="sp">
+          <span class="state"><i></i>进行中 · 每周三更新</span>
+          <h3>向野而行</h3>
+          <p class="desc">户外与自然的春日观察企划，聚焦徒步、露营与野外记录，强调低干扰拍摄与在地环境保护。</p>
+          <ul>
+            <li>山径上的第一株野杜鹃</li>
+            <li>溪流边的无痕露营实践</li>
+            <li>一位自然观察者的十年笔记</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= S: 关键词深度解析（长文） ======= -->
+  <section class="sec alt" id="read">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="l">
+          <h2>品牌解读 <span>·</span> 何谓春色漾荡</h2>
+          <p>这是春色漾荡对自身关键词的一次完整说明，也是我们持续运营六年的内容方法论。</p>
+        </div>
+        <div class="r">全文约 1100 字</div>
+      </div>
+
+      <div class="read">
+        <p class="lead">作为一家以季节影像为核心的企业，春色漾荡并不只是把“春天”当作一个拍摄题材。我们更愿意把它理解成一种观看世界的方法：在光线变软的季节里，重新练习发现、等待与记录。</p>
+
+        <h3>“春色”是一种被重新校准的注意力</h3>
+        <p>春色漾荡成立之初，团队只有四个人和一台二手相机。那时我们常常在同一个公园里连续拍摄二十天，只为弄清一件事：同一棵树下，早晨七点和傍晚五点的光到底差在哪里。这件事听起来笨拙，却奠定了品牌的底色——<b>春色不是饱和度更高的滤镜，而是被重新校准过的注意力</b>。当一个人愿意为一棵开花的海棠停十五分钟，他看见的就不再只是花，而是风、鸟、路人的脚步和光斑挪动的速度。</p>
+        <p>因此，在春色漾荡的官方创作手册里，第一条规则永远不是“拍得好看”，而是“先看清楚”。我们要求创作者在提交选题时写清三件事：你观察了多久、你放弃过哪些镜头、你和被拍摄者说过什么话。这三项看似与影像技术无关，却直接决定了成片是否具备可被反复观看的品质。</p>
+
+        <div class="quote">“我们不做春天的滤镜，我们做春天的底片。”——这是团队内部最常被引用的一句话，也被印在了工作室进门的第一面墙上。</div>
+
+        <h3>“漾荡”是内容的传播方式</h3>
+        <p>如果春色指向观察，漾荡则指向传播。水纹荡开的方式，是先有落点，再有圈层，最后扩散到更远的地方。春色漾荡的内容生态正是按这个逻辑搭建的：先由签约创作者完成垂直领域的深度选题，再由编辑部将其整理为专题，最后通过社区、榜单与共创征集让内容持续被讨论。<b>我们从不追求一次性的爆款，而是追求可以被反复检索、反复引用的精品内容</b>。</p>
+        <p>这也是为什么我们坚持为每一部作品建立完整的元数据——取景地、拍摄时间、器材、创作者手记、后续回访。观众在观看《城市春日档案》时，可以顺着一条时间线看到同一地点连续三年的变化。这种长期性，是短视频平台难以提供的，也是企业级内容平台真正的壁垒所在。</p>
+
+        <h3>创作者优先，用户至上</h3>
+        <p>春色漾荡的创作者体系分为签约、合作与社区三层。签约创作者享有选题孵化基金与设备支持，合作创作者按项目结算，社区层则对所有用户开放投稿。三层的共同标准只有一条：<b>真实优先于精致</b>。我们见过太多为了画面完美而反复重拍、最终失去温度的春日影像，因此在审片会上，一部略带手抖但有真实呼吸声的作品，往往比一部构图严谨却毫无情绪的作品更容易通过。</p>
+        <p>同时，作为一个持续运营的内容平台，我们也承担相应的社会责任。自二〇二二年起，春色漾荡与多地的自然保护机构合作，在拍摄指南中加入“不踩踏花期、不使用诱拍、不打扰育雏”的具体条款，并将户外企划的部分收益用于本地生态维护。这些工作不会直接带来流量，却是品牌值得信赖的原因。</p>
+
+        <h3>为什么我们坚持“官方发布”与“正版高清”</h3>
+        <p>在内容行业，版权与画质看似是技术问题，实则是态度问题。春色漾荡所有在官网发布的影像均经过素材确权与高清修复，禁止二次搬运与去水印传播。这既是对创作者劳动的尊重，也是对观众体验的承诺。我们相信，一个愿意在清晰度和授权文件上花时间的品牌，才配得上观众在春天里投入的那些注意力。</p>
+        <p>未来三年，春色漾荡将继续深耕春日题材的垂直领域，把“季节影像档案”扩展到夏、秋、冬，形成完整的四季内容体系。我们希望通过持续的内容投入，让更多人相信：记录本身就是一种温柔的力量。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= S5 创作者矩阵（单行名录） ======= -->
+  <section class="sec" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="l">
+          <h2>创作者名录 <span>·</span> 镜头后的人</h2>
+          <p>春色漾荡社区汇聚 47 位签约创作者与超过两万名投稿用户，以下为本月重点推荐的创作者。</p>
+        </div>
+        <div class="r"><a href="#join">申请成为创作者 →</a></div>
+      </div>
+      <div class="au-list">
+        <article class="au">
+          <div class="av" style="background:linear-gradient(135deg,#4a7c59,#6d9a78)">山</div>
+          <h3>山野小满</h3>
+          <span class="field">城市探索 · 记录</span>
+          <div class="nums"><span>作品 <b>128</b></span><span>粉丝 <b>18.6万</b></span></div>
+          <p class="bio">前市政规划师，现全职影像创作者。擅长用长镜头记录城市边缘的日常，代表作《城市春日档案》系列已连续更新三年，坚持不起眼角落里也有值得被看见的春天。</p>
+          <button class="more" data-modal="authorModal" data-name="山野小满" data-bio="前市政规划师，现全职影像创作者。擅长用长镜头记录城市边缘的日常，代表作《城市春日档案》系列已连续更新三年。">查看档案</button>
+        </article>
+        <article class="au">
+          <div class="av" style="background:linear-gradient(135deg,#a9805a,#c9a227)">栗</div>
+          <h3>阿栗的灶台</h3>
+          <span class="field">美食烹饪 · 手作</span>
+          <div class="nums"><span>作品 <b>96</b></span><span>粉丝 <b>14.2万</b></span></div>
+          <p class="bio">在厨房里长大的人，做过五年餐厅后厨。视频以节令食材为线索，讲清一道菜为什么这样做，也讲清食物与人的关系，风格朴素、步骤清楚、可复现。</p>
+          <button class="more" data-modal="authorModal" data-name="阿栗的灶台" data-bio="在厨房里长大的人，做过五年餐厅后厨。视频以节令食材为线索，讲清一道菜为什么这样做，也讲清食物与人的关系。">查看档案</button>
+        </article>
+        <article class="au">
+          <div class="av" style="background:linear-gradient(135deg,#6d9a78,#33573f)">南</div>
+          <h3>南窗笔记</h3>
+          <span class="field">知识科普 · 自然观察</span>
+          <div class="nums"><span>作品 <b>73</b></span><span>粉丝 <b>9.8万</b></span></div>
+          <p class="bio">植物学专业出身，长期在野外做物候记录。擅长把专业的自然知识讲得轻松可懂，视频常配手绘示意图，被多所学校的自然课堂作为补充材料使用。</p>
+          <button class="more" data-modal="authorModal" data-name="南窗笔记" data-bio="植物学专业出身，长期在野外做物候记录。擅长把专业的自然知识讲得轻松可懂，视频常配手绘示意图。">查看档案</button>
+        </article>
+        <article class="au">
+          <div class="av" style="background:linear-gradient(135deg,#8a6a4a,#a9805a)">雾</div>
+          <h3>雾里剪辑室</h3>
+          <span class="field">创作幕后 · 教程</span>
+          <div class="nums"><span>作品 <b>54</b></span><span>粉丝 <b>7.4万</b></span></div>
+          <p class="bio">独立剪辑师，服务过多部纪录短片。作品以幕后拆解为主，从素材整理、节奏设计到调色思路都有完整讲解，是社区里被收藏最多的实用型创作者。</p>
+          <button class="more" data-modal="authorModal" data-name="雾里剪辑室" data-bio="独立剪辑师，服务过多部纪录短片。作品以幕后拆解为主，从素材整理、节奏设计到调色思路都有完整讲解。">查看档案</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= S6 社区口碑（双列短评） ======= -->
+  <section class="sec alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="l">
+          <h2>社区口碑 <span>·</span> 观众怎么说</h2>
+          <p>来自官网、社区与共创活动的真实评价，也是我们持续运营最重要的参考。</p>
+        </div>
+        <div class="r">综合评分 4.9 / 5</div>
+      </div>
+
+      <div class="cm-grid">
+        <div class="cm">
+          <div class="ct">
+            <div class="cav" style="background:#4a7c59">林</div>
+            <div><b>林间有风</b><small>社区用户 · 两年</small></div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <p>《城市春日档案》是我每周固定会看的片子。节奏真的慢，但不是那种空镜堆砌的慢，是真的有人在里面生活。看完会想出门走一走。</p>
+          <div class="ref">评价作品：城市春日档案 第9期</div>
+        </div>
+        <div class="cm">
+          <div class="ct">
+            <div class="cav" style="background:#a9805a">胖</div>
+            <div><b>胖橘不上班</b><small>创作者 · 合作方</small></div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <p>作为入驻创作者，最直接的感受是审片很认真。编辑会具体指出第几分钟的收音问题，而不是一句“再改改”，这种专业度在小平台很少见。</p>
+          <div class="ref">评价维度：合作体验</div>
+        </div>
+        <div class="cm">
+          <div class="ct">
+            <div class="cav" style="background:#6d9a78">陈</div>
+            <div><b>陈小满不姓陈</b><small>社区用户 · 新用户</small></div>
+            <div class="stars">★★★★☆</div>
+          </div>
+          <p>内容确实好，就是希望移动端能支持倍速记忆，每次点进去都要重新调。整体还是很喜欢这个平台的调性，干净。</p>
+          <div class="ref">评价维度：产品体验</div>
+        </div>
+        <div class="cm">
+          <div class="ct">
+            <div class="cav" style="background:#c9a227">苏</div>
+            <div><b>苏州河慢跑者</b><small>社区用户 · 一年</small></div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <p>跟着《晨跑者的春天》改了作息，现在五点半起床。视频里那句“天亮之前城市是属于自己的”，说得很对。</p>
+          <div class="ref">评价作品：晨跑者的春天</div>
+        </div>
+        <div class="cm">
+          <div class="ct">
+            <div class="cav" style="background:#8a6a4a">阿</div>
+            <div><b>阿栗的邻居</b><small>社区用户 · 三年</small></div>
+          </div>
+          <p>灶台系列的菜谱步骤写得特别清楚，我照着做了青团，第一次就成功了。希望多出一些适合两个人的小份量。</p>
+          <div class="ref">评价作品：一碗春食</div>
+        </div>
+        <div class="cm">
+          <div class="ct">
+            <div class="cav" style="background:#33573f">纪</div>
+            <div><b>纪录片老王</b><small>行业观察者</small></div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <p>从行业角度看，春色漾荡把季节题材做成了可检索的档案库，这在内容平台里是少见的长期主义做法，值得同行参考。</p>
+          <div class="ref">评价维度：行业观察</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= S7 企业动态 + 合作品牌 ======= -->
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="l">
+          <h2>企业动态 <span>·</span> 官方发布</h2>
+          <p>关于春色漾荡的内容更新、赛事报名与合作进展，均在官网第一时间公布。</p>
+        </div>
+        <div class="r"><a href="#faq">需要帮助？ →</a></div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:38px" class="news-grid">
+        <ul class="log">
+          <li>
+            <div class="lt">2026 / 11 / 26</div>
+            <h3>《24帧·城市春日档案》第十期开放报名</h3>
+            <p>本期主题为“春天的声音”，面向所有社区用户征集三分钟以内的原创影像，报名通道将在本月末关闭，入选作品获得官网首页推荐位。</p>
+          </li>
+          <li>
+            <div class="lt">2026 / 11 / 18</div>
+            <h3>春色漾荡高清修复计划第二期完成</h3>
+            <p>对 2020 至 2022 年间发布的 186 部作品完成画面与音频修复，全部支持 4K 播放，老片可在精选影像区重新观看。</p>
+          </li>
+          <li>
+            <div class="lt">2026 / 11 / 05</div>
+            <h3>与三家地方自然保护机构达成合作</h3>
+            <p>双方将在户外拍摄规范、生态记录与青年创作者培养方面展开长期合作，共同推动低干扰影像拍摄标准的普及。</p>
+          </li>
+        </ul>
+
+        <div>
+          <h3 style="font-size:17px;color:var(--green-d);margin-bottom:16px;letter-spacing:.8px">合作品牌与伙伴</h3>
+          <div class="pt-grid">
+            <div class="pt"><span class="pl">青野制物</span><small>户外装备</small></div>
+            <div class="pt"><span class="pl">南岸书店</span><small>文化空间</small></div>
+            <div class="pt"><span class="pl">慢田咖啡</span><small>咖啡品牌</small></div>
+            <div class="pt"><span class="pl">石桥民宿</span><small>在地旅宿</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="sec alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="l">
+          <h2>帮助中心 <span>·</span> 常见问题</h2>
+          <p>关于投稿、版权、观看与合作的常见疑问，点击问题即可展开查看。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>如何向春色漾荡投稿？</summary>
+          <p>点击页面顶部或底部的“投稿”按钮，填写作品标题、简介、原创声明与素材链接即可提交。编辑部通常在五个工作日内反馈，通过初审的作品会进入人工复审与画面确认环节。</p>
+        </details>
+        <details>
+          <summary>投稿作品需要满足哪些技术要求？</summary>
+          <p>建议分辨率不低于 1080P，帧率 24 或 25 帧，音频采样率 48kHz。若使用手机拍摄，请尽量保留原始文件，不要经过多次压缩传输，以免影响二次剪辑与修复。</p>
+        </details>
+        <details>
+          <summary>作品版权如何归属？</summary>
+          <p>作品著作权始终归创作者本人所有，春色漾荡仅获得在官网及官方社区范围内展示与推广的非独家授权。任何商业用途都会单独签署协议并另行结算，不存在默认买断的情况。</p>
+        </details>
+        <details>
+          <summary>官网的影像可以下载吗？</summary>
+          <p>标有“官方发布”的精选作品可在获得授权后申请高清源文件，用于教学或非商业放映；社区作品请直接联系创作者本人。未经授权，请勿搬运或去除水印传播。</p>
+        </details>
+        <details>
+          <summary>成为签约创作者有什么条件？</summary>
+          <p>需要在官网累计发布不少于十部原创作品，且有两部进入过精选区，同时接受一次线上访谈。签约后可获得选题孵化支持、设备借用与固定排期推荐。</p>
+        </details>
+        <details>
+          <summary>春季共创征集什么时候截止？</summary>
+          <p>本季《24帧》共创征集将在 2027 年 1 月 15 日 24 时截止，结果于 2 月上旬在官网与企业动态中公布，入选者将受邀参加线下放映交流。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= S7 投稿 CTA ======= -->
+  <section class="sec" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你看到的春天，交给我们</h2>
+          <p>春色漾荡长期开放投稿与共创合作。无论你用的是专业机身还是手机，只要画面里有真实的观察，我们都愿意认真看一遍。请准备好作品简介与原创声明，通过官网入口提交。</p>
+          <div class="acts">
+            <button class="btn btn-gold" data-modal="joinModal">立即投稿</button>
+            <button class="btn btn-ghost" data-modal="feedbackModal">意见建议</button>
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="info">
+          <div><b>合作邮箱</b>creator@springripple.studio</div>
+          <div><b>工作时间</b>周一至周五 10:00–18:30</div>
+          <div><b>内容社区</b>两万余名创作者在此更新</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======= S8 页脚 ======= -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="fbrand">
+          <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="15" fill="#4a7c59"/>
+            <path d="M32 12c6 8 10 14 10 20a10 10 0 0 1-20 0c0-6 4-12 10-20z" fill="#f7f3e8"/>
+            <path d="M32 30v22" stroke="#c9a227" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <b>春色漾荡</b>
+        </div>
+        <p>春色漾荡官方网站 | 专注春日治愈影像与在地生活的视频品牌。我们深耕季节影像的垂直领域，坚持原创、正版与高清标准，为创作者与企业搭建高品质内容生态。</p>
+      </div>
+      <div>
+        <h4>浏览内容</h4>
+        <ul>
+          <li><a href="#videos">精选影像</a></li>
+          <li><a href="#plans">专题企划</a></li>
+          <li><a href="#read">品牌解读</a></li>
+          <li><a href="#authors">创作者名录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">社区口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#join">投稿与联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>官方信息</h4>
+        <p>运营主体：春色漾荡影像文化有限公司<br>
+        持续运营中 · 用户至上 · 品质优先<br>
+        本网站所有影像均为原创正版内容，未经许可请勿转载。</p>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 春色漾荡官方网站 · 版权所有</span>
+      <span>内容备案号：文影备 2026-0421 · 持续运营 · 值得信赖</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 弹窗：投稿 -->
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinTtl">
+  <div class="box">
+    <button class="x" data-close aria-label="关闭">×</button>
+    <h3 id="joinTtl">提交作品投稿</h3>
+    <p>请填写作品标题与简介，我们会认真看完每一部投稿。</p>
+    <input id="joinTitle" type="text" placeholder="作品标题，例如：城市春日档案 第10期" aria-label="作品标题">
+    <textarea id="joinDesc" rows="4" placeholder="用几句话描述你的观察与拍摄过程" aria-label="作品简介" style="margin-top:10px"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-main" id="joinSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 弹窗：作者档案 -->
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTtl">
+  <div class="box">
+    <button class="x" data-close aria-label="关闭">×</button>
+    <h3 id="authorTtl">创作者档案</h3>
+    <p id="authorBio">—</p>
+    <div class="row"><button class="btn btn-main" data-close>知道了</button></div>
+  </div>
+</div>
+
+<!-- 弹窗：反馈 -->
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTtl">
+  <div class="box">
+    <button class="x" data-close aria-label="关闭">×</button>
+    <h3 id="fbTtl">意见与建议</h3>
+    <p>你的反馈会直接进入编辑部收件箱，帮助我们持续改进。</p>
+    <textarea id="fbText" rows="4" placeholder="请描述你遇到的问题或建议" aria-label="意见内容"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-main" id="fbSubmit">发送</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2400);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mNav = document.getElementById('mNav');
+  burger.addEventListener('click', function(){
+    var on = mNav.classList.toggle('on');
+    burger.setAttribute('aria-expanded', on ? 'true' : 'false');
+  });
+  mNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mNav.classList.remove('on');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFb = document.getElementById('searchFb');
+  var indexData = [
+    '城市春日档案 · 早七点的河堤公园',
+    '厨房里的春天 · 三道春日时蔬小菜',
+    '晨跑者的春天 · 五点半的城市呼吸',
+    '老屋翻新的春天 · 一间三十平米工作室',
+    '花市清晨 · 跟着摊主逛一次批发市场',
+    '镜头背后的春天 · 一次纪录片现场记录',
+    '山野小满', '阿栗的灶台', '南窗笔记', '雾里剪辑室',
+    '24帧 · 城市春日档案', '一碗春食', '向野而行'
+  ];
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchFb.innerHTML = '试试搜索 <b>城市春日档案</b>、<b>厨房里的春天</b> 或创作者昵称。';
+      searchFb.classList.add('on');
+      return;
+    }
+    var hit = indexData.filter(function(t){ return t.indexOf(q) > -1; });
+    if(hit.length){
+      searchFb.innerHTML = '找到 ' + hit.length + ' 条与「<b>' + escapeHtml(q) + '</b>」相关的内容：<br>' +
+        hit.slice(0,4).map(function(t){ return '· ' + escapeHtml(t); }).join('<br>');
+    }else{
+      searchFb.innerHTML = '暂未找到与「<b>' + escapeHtml(q) + '</b>」直接相关的内容，可尝试更换关键词或浏览精选影像区。';
+    }
+    searchFb.classList.add('on');
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  searchInput.addEventListener('input', function(){ if(!searchInput.value.trim()) searchFb.classList.remove('on'); });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')) searchFb.classList.remove('on');
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.v-acts .like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base'),10) || 0;
+    var numEl = btn.querySelector('span');
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      var n = base + (on ? 1 : 0);
+      numEl.textContent = n > 9999 ? (n/10000).toFixed(1) + '万' : n;
+      btn.classList.toggle('on', on);
+      toast(on ? '已点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.v-acts .fav').forEach(function(btn){
+    var shadow = btn.querySelector('svg');
+    var text = btn.querySelector('span');
+    var on = false;
+    btn.addEventListener('click', function(){
+      on = !on;
+      shadow.setAttribute('fill', on ? 'currentColor' : 'none');
+      text.textContent = on ? '已收藏' : '收藏';
+      btn.classList.toggle('on', on);
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 分享 ---------- */
+  function shareInfo(){
+    var title = document.title;
+    if(navigator.share){
+      navigator.share({ title: title, text: '春色漾荡 · 春日治愈影像官方网站' }).catch(function(){});
+      return;
+    }
+    toast('可复制链接后分享至微信、微博或 QQ');
+  }
+  document.querySelectorAll('.v-acts .share').forEach(function(b){
+    b.addEventListener('click', shareInfo);
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var text = location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制'); }
+      catch(e){ toast('复制失败，请手动选择地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast('链接已复制'); }).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* ---------- 弹窗通用 ---------- */
+  var currentModal = null;
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('on');
+    currentModal = m;
+    var f = m.querySelector('input,textarea,button');
+    if(f) setTimeout(function(){ f.focus(); }, 60);
+  }
+  function closeModal(){
+    if(currentModal){ currentModal.classList.remove('on'); currentModal = null; }
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(el){
+    el.addEventListener('click', function(){
+      var id = el.getAttribute('data-modal');
+      if(id === 'authorModal'){
+        var name = el.getAttribute('data-name') || '创作者';
+        var bio = el.getAttribute('data-bio') || '';
+        document.getElementById('authorTtl').textContent = name + ' · 创作者档案';
+        document.getElementById('authorBio').textContent = bio + ' 目前作品已全部在春色漾荡官网发布，支持高清播放与收藏。';
+      }
+      openModal(id);
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeModal);
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModal(); });
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- 投稿提交 / 反馈提交 ---------- */
+  document.getElementById('joinSubmit').addEventListener('click', function(){
+    var t = document.getElementById('joinTitle').value.trim();
+    if(!t){ toast('请先填写作品标题'); return; }
+    document.getElementById('joinTitle').value = '';
+    document.getElementById('joinDesc').value = '';
+    closeModal();
+    toast('投稿已提交，编辑部将在五个工作日内反馈');
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var v = document.getElementById('fbText').value.trim();
+    if(!v){ toast('请先填写你的建议'); return; }
+    document.getElementById('fbText').value = '';
+    closeModal();
+    toast('感谢反馈，我们已收到');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('on', window.scrollY > 620);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  var statsDone = false;
+  var statEls = document.querySelectorAll('.stats b');
+  var statRaw = [];
+  statEls.forEach(function(el, i){
+    statRaw[i] = el.textContent;
+    el.textContent = '0';
+  });
+  function animateStats(){
+    if(statsDone) return;
+    statsDone = true;
+    statEls.forEach(function(el, i){
+      var target = statRaw[i];
+      var num = parseFloat(target.replace(/[^\d.]/g, '')) || 0;
+      var suffix = target.indexOf('万') > -1 ? '万' : '';
+      var hasComma = target.indexOf(',') > -1;
+      var start = null;
+      var dur = 1100;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var ease = 1 - Math.pow(1 - p, 3);
+        var val = Math.round(num * ease);
+        el.textContent = (hasComma ? val.toLocaleString('en-US') : val) + suffix;
+        if(p < 1) requestAnimationFrame(step);
+        else el.textContent = target;
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ animateStats(); io.disconnect(); } });
+    }, { threshold: 0.4 });
+    var heroStats = document.querySelector('.stats');
+    if(heroStats) io.observe(heroStats);
+  }else{
+    animateStats();
+  }
+})();
+</script>
+</body>
+  </html>
